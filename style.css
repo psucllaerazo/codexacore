@@ -234,3 +234,23 @@
         max-height: 18px !important;
     }
 }
+
+
+.plan-card {
+    cursor: pointer;
+}
+
+.plan-card.plan-selected {
+    border-color: rgba(221, 183, 255, 0.9) !important;
+    box-shadow:
+        0 0 0 1px rgba(221, 183, 255, 0.35),
+        0 0 35px rgba(144, 40, 233, 0.28);
+    transform: translateY(-6px);
+}
+
+.plan-card.plan-selected .plan-select-btn {
+    background: #9028e9;
+    color: #ffffff;
+    border-color: #9028e9;
+}
+
