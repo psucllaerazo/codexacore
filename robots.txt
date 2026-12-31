@@ -1,5 +1,2 @@
 User-agent: *
-Disallow: /admin/
-Allow: /
-
-Sitemap: https://codexacore.com/sitemap.xml
+Disallow: /
